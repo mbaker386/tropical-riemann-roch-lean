@@ -1,0 +1,43 @@
+module
+public import TropicalRR.Next.Rays
+public import TropicalRR.Next.Divisor
+public import TropicalRR.Next.Arclength
+public import TropicalRR.Next.Directions
+public import TropicalRR.Next.Interior
+public import TropicalRR.Next.Counts
+public import TropicalRR.Next.Models
+public import TropicalRR.Next.Signed
+public import TropicalRR.Next.Affine
+public import TropicalRR.Next.Assemble
+public import TropicalRR.Next.Coefficients
+public import TropicalRR.Next.Principal
+public import TropicalRR.Next.Group
+public import TropicalRR.Next.Constant
+public import TropicalRR.Next.Crossing
+public import TropicalRR.Next.Calculus
+public import TropicalRR.Next.Chord
+public import TropicalRR.Next.Systems
+public import TropicalRR.Next.Transport
+public import TropicalRR.Next.Rank
+public import TropicalRR.Next.Interpolation
+public import TropicalRR.Next.Defect
+public import TropicalRR.Next.Complement
+public import TropicalRR.Next.Perturb
+public import TropicalRR.Next.HeightOrder
+public import TropicalRR.Next.Propagation
+public import TropicalRR.Next.Alternative
+public import TropicalRR.Next.Selection
+public import TropicalRR.Next.Variation
+public import TropicalRR.Next.ChainNodes
+public import TropicalRR.Next.NodeSum
+public import TropicalRR.Next.ChainSlope
+public import TropicalRR.Next.ChainEnds
+public import TropicalRR.Next.AffineHeight
+public import TropicalRR.Next.Prefix
+public import TropicalRR.Next.Mean
+public import TropicalRR.Next.Replace
+public import TropicalRR.Next.EdgeCost
+public import TropicalRR.Next.PositiveTest
+public import TropicalRR.Next.Vertices
+
+/-! Rational functions, height defects and rank-determining vertices. -/

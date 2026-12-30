@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+type: software
+title: "Tropical Riemann–Roch in Lean 4"
+authors:
+  - given-names: Matthew
+    family-names: Baker
+message: >-
+  Please cite Matthew Baker’s paper Revisiting the tropical Riemann–Roch theorem
+  and the exact software commit or release you used.
+license: Apache-2.0
+repository-code: "https://github.com/mbaker386/tropical-riemann-roch-lean"
+url: "https://github.com/mbaker386/tropical-riemann-roch-lean"
