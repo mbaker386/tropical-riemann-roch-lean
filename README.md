@@ -1,5 +1,7 @@
 # Tropical Riemann–Roch in Lean 4
 
+[![Verify](https://github.com/mbaker386/tropical-riemann-roch-lean/actions/workflows/verify.yml/badge.svg)](https://github.com/mbaker386/tropical-riemann-roch-lean/actions/workflows/verify.yml)
+
 How many pointwise inequalities imply all the others? Fix a finite global section $u$ of a divisor $D$ on a metric graph. We want to choose $k$ distinct points so that, for every global section $f$, the inequalities $f \ge u$ at those points imply $f \ge u$ everywhere. We must be able to avoid any prescribed finite set of points while keeping $u$ fixed.
 
 The least $k$ for which some $u$ works is the **evaluation dimension** $h^0(D)$. We set $h^0(D)=0$ if there is no finite global section. How does it change when we replace $D$ by $K-D$?
